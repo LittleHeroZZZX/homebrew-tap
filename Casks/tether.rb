@@ -1,9 +1,9 @@
 cask "tether" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.0"
-  sha256 arm:   "db31b7b8ed211a55b102a0affc209a0700506163e97668035fc03c1fc01dd1cd",
-         intel: "c8a24c04f675c3792dbb9dab800602f8ce062d1125a3c3aa3b55b9c75e3ab662"
+  version "0.3.0"
+  sha256 arm:   "1ffb9afd3c03882bf1ca49339163daf9ff5d14eeaf2e39a3e275a27ad64bc5b8",
+         intel: "826c9dcdb6f5e9467a2d6cea00ae2f4386766c255b5521d80f3bd9cf7304e0e4"
 
   url "https://github.com/LittleHeroZZZX/Tether/releases/download/v#{version}/Tether_#{version}_#{arch}.dmg",
       verified: "github.com/LittleHeroZZZX/Tether/"
